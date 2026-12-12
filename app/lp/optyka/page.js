@@ -16,6 +16,53 @@ const reels = [
   { src: '', label: 'Dzień w salonie', brand: 'Pracownie Optyczne' },
 ];
 
+/* ───────────────────────────────────────────────────────────────
+   PAKIETY — ceny są propozycją, zmieniasz je tutaj jedną liczbą.
+   Celowo sprzedajemy produkcję, nie prowadzenie profilu.
+   ─────────────────────────────────────────────────────────────── */
+const packages = [
+  {
+    name: 'Start',
+    price: 'od 900 zł',
+    unit: 'jednorazowo',
+    forWhom: 'Dla salonu, który dopiero zaczyna',
+    items: [
+      'Zdjęcia witryny, wnętrza i gabinetu',
+      '2 rolki',
+      'Opis profilu',
+      '10 gotowych tematów na kolejne tygodnie',
+    ],
+    featured: false,
+  },
+  {
+    name: 'Stały content',
+    price: '1200 zł',
+    unit: 'miesięcznie, umowa na 3 miesiące',
+    forWhom: 'Dla salonu, który chce publikować regularnie',
+    items: [
+      'Jedna sesja w salonie co miesiąc',
+      '4 rolki i 15 zdjęć',
+      'Napisane teksty do każdego materiału',
+      'Kalendarz publikacji',
+      'Krótkie podsumowanie, co zadziałało',
+    ],
+    featured: true,
+  },
+  {
+    name: 'Sesja',
+    price: 'od 1500 zł',
+    unit: 'jednorazowo',
+    forWhom: 'Dla salonu, który chce najpierw sprawdzić efekt',
+    items: [
+      'Jeden przyjazd, 2–3 godziny',
+      '4 rolki i 15 zdjęć',
+      'Napisane teksty do każdego materiału',
+      'Gotowe w 5 dni roboczych',
+    ],
+    featured: false,
+  },
+];
+
 const steps = [
   {
     n: '01',
@@ -253,22 +300,71 @@ export default function OptykaLanding() {
           <p className="t-label">Zakres współpracy</p>
           <div
             style={{
-              border: '1px dashed var(--gold)',
-              borderRadius: 'var(--r-lg)',
-              padding: 24,
-              display: 'flex',
-              flexDirection: 'column',
-              gap: 10,
-              background: 'rgba(168,130,74,0.04)',
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+              gap: 20,
+              alignItems: 'start',
             }}
           >
-            <p className="t-label t-gold">Do uzupełnienia przez Ciebie</p>
-            <p className="t-body" style={{ fontSize: 15, maxWidth: '58ch' }}>
-              Tu wchodzą dwa albo trzy warianty współpracy: co dokładnie dostaje salon, ile materiałów
-              miesięcznie, czy dochodzi prowadzenie profilu. Ceny możesz pominąć, ale zakres musi być
-              jasny — bez niego nikt nie napisze.
-            </p>
+            {packages.map((p) => (
+              <div
+                key={p.name}
+                className="card-premium"
+                style={{
+                  padding: 26,
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 14,
+                  minWidth: 0,
+                  border: p.featured ? '1.5px solid var(--gold)' : undefined,
+                }}
+              >
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+                  {p.featured && <span className="t-label t-gold">Najczęściej wybierany</span>}
+                  <h3 className="t-subheading" style={{ fontSize: 21 }}>
+                    {p.name}
+                  </h3>
+                  <p className="t-caption">{p.forWhom}</p>
+                </div>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+                  <span
+                    className="t-display"
+                    style={{ fontSize: 30, lineHeight: 1.1, fontVariantNumeric: 'tabular-nums' }}
+                  >
+                    {p.price}
+                  </span>
+                  <span className="t-caption">{p.unit}</span>
+                </div>
+                <ul
+                  style={{
+                    margin: 0,
+                    padding: 0,
+                    listStyle: 'none',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: 7,
+                  }}
+                >
+                  {p.items.map((it) => (
+                    <li key={it} className="t-body" style={{ fontSize: 14.5, lineHeight: 1.45 }}>
+                      {it}
+                    </li>
+                  ))}
+                </ul>
+                <a
+                  className={p.featured ? 'btn-primary' : 'btn-secondary'}
+                  href="#kontakt"
+                  style={{ marginTop: 'auto', textAlign: 'center' }}
+                >
+                  Napisz do mnie
+                </a>
+              </div>
+            ))}
           </div>
+          <p className="t-caption" style={{ maxWidth: '62ch' }}>
+            Ceny netto. Pakiety obejmują produkcję materiałów — nie obejmują moderacji profilu ani
+            odpisywania na wiadomości i komentarze.
+          </p>
         </div>
       </section>
 
