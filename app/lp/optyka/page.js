@@ -11,9 +11,19 @@ export const metadata = {
    Dopóki `src` jest puste, w tym miejscu rysuje się ramka z opisem.
    ─────────────────────────────────────────────────────────────── */
 const reels = [
-  { src: '', label: 'Nowa kolekcja', brand: 'Pracownie Optyczne' },
-  { src: '', label: 'Badanie wzroku', brand: 'Pracownie Optyczne' },
-  { src: '', label: 'Dzień w salonie', brand: 'Pracownie Optyczne' },
+  {
+    src: '/lp/prezent.mp4',
+    poster: '/lp/prezent.jpg',
+    label: 'Okulary na prezent',
+    brand: 'Pracownie Optyczne',
+  },
+  {
+    src: '/lp/kulisy.mp4',
+    poster: '/lp/kulisy.jpg',
+    label: 'Kulisy nagrywania w salonie',
+    brand: 'Pracownie Optyczne',
+  },
+  { src: '', label: 'Kolejna rolka', brand: 'Pracownie Optyczne' },
 ];
 
 /* ───────────────────────────────────────────────────────────────
@@ -81,7 +91,7 @@ const steps = [
   },
 ];
 
-function Reel({ src, label, brand }) {
+function Reel({ src, poster, label, brand }) {
   return (
     <figure
       style={{
@@ -106,11 +116,13 @@ function Reel({ src, label, brand }) {
         {src ? (
           <video
             src={src}
+            poster={poster}
             muted
             loop
             playsInline
             autoPlay
-            preload="metadata"
+            preload="none"
+            aria-label={`${label} — ${brand}`}
             style={{ width: '100%', height: '100%', objectFit: 'cover' }}
           />
         ) : (
