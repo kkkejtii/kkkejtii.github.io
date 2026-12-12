@@ -20,27 +20,21 @@ function Fade({ children, delay = 0, y = 20 }) {
 const services = [
   {
     no: '01',
-    title: 'Marketing Strategy',
-    desc: 'Kampanie digital, content strategy, brand positioning, analytics i optymalizacja. Każda decyzja poparta danymi.',
-    tags: ['Campaigns', 'Analytics', 'SEO', 'Email'],
+    title: 'Content i produkcja wideo',
+    desc: 'Scenariusze, nagrania i montaż rolek, zdjęcia, copy. Prowadzę też produkcję dla zespołu twórców, żeby wszystko trzymało jeden styl.',
+    tags: ['Rolki', 'Zdjęcia', 'Copy', 'Social'],
   },
   {
     no: '02',
-    title: 'Content Creation',
-    desc: 'Zdjęcia, video, Reels, copywriting, social media. Tworzę treści, które angażują i konwertują.',
-    tags: ['Photo', 'Video', 'Copy', 'Social'],
+    title: 'Kampanie i wyniki',
+    desc: 'Kampanie Meta na formularze kontaktowe, analiza kosztu leada, raportowanie wyników profili. Decyzje na podstawie danych, nie wrażeń.',
+    tags: ['Meta Ads', 'Lead gen', 'KPI', 'Power BI'],
   },
   {
     no: '03',
-    title: 'Personal Branding',
-    desc: 'Budowanie marki osobistej od podstaw — identyfikacja wizualna, pozycjonowanie, strategia komunikacji.',
-    tags: ['Identity', 'Strategy', 'Growth'],
-  },
-  {
-    no: '04',
-    title: 'Creative Direction',
-    desc: 'Art direction sesji zdjęciowych i kampanii. Połączenie estetyki z efektywnością komunikacji marki.',
-    tags: ['Editorials', 'Campaigns', 'Styling'],
+    title: 'Automatyzacja z AI',
+    desc: 'Procesy, które odciążają zespół: odpowiedzi na komentarze z akceptacją człowieka, powtarzalne pakiety treści, materiały składane zgodnie z brandbookiem.',
+    tags: ['n8n', 'Meta API', 'Slack', 'AI'],
   },
 ];
 

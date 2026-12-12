@@ -171,7 +171,7 @@ export default function Hero() {
         transition={{ delay: 1.2, duration: 0.7 }}
         style={{ position: 'absolute', top: 84, right: 'var(--gutter)', zIndex: 20 }}
       >
-        <p className="t-label" style={{ color: 'rgba(230,222,210,0.18)' }}>Est. 2021</p>
+        <p className="t-label" style={{ color: 'rgba(230,222,210,0.18)' }}>Warszawa</p>
       </motion.div>
 
       {/* Scroll indicator */}

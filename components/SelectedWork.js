@@ -21,42 +21,42 @@ function Fade({ children, delay = 0, y = 20 }) {
 
 const projects = [
   {
-    slug:     'summer-campaign',
+    slug:     'pracownie-optyczne',
     no:       '001',
-    category: 'Social Media · Marketing',
-    title:    'Summer Campaign',
-    year:     '2024',
-    result:   'Organic reach ×3.4',
+    category: 'Marketing · Social Media',
+    title:    'Pracownie Optyczne',
+    year:     '2026',
+    result:   'Sieć ~84 salonów, ~50 profili',
     size:     'large',   // 2 rows
     bg:       'linear-gradient(145deg, #C8B89A 0%, #9A7D60 45%, #3D2E20 100%)',
   },
   {
-    slug:     'editorial-series',
+    slug:     'automatyzacja-n8n',
     no:       '002',
-    category: 'Content Creation · Modeling',
-    title:    'Editorial Series',
-    year:     '2023',
-    result:   '+220% growth',
+    category: 'Automatyzacja · AI',
+    title:    'Automatyzacja odpowiedzi',
+    year:     '2026',
+    result:   'AI pisze, człowiek zatwierdza',
     size:     'normal',
     bg:       'linear-gradient(155deg, #D4C8B8 0%, #A89278 50%, #5A4434 100%)',
   },
   {
-    slug:     'brand-identity-project',
+    slug:     'akademia-contentu',
     no:       '003',
-    category: 'Brand Collaborations',
-    title:    'Brand Identity',
-    year:     '2024',
-    result:   'Visual system',
+    category: 'Szkolenia · Content',
+    title:    'Akademia Contentu',
+    year:     '2026',
+    result:   'Sześć odcinków, autorski program',
     size:     'normal',
     bg:       'linear-gradient(160deg, #E0D8CC 0%, #B8A890 50%, #6A5843 100%)',
   },
   {
-    slug:     'digital-strategy',
+    slug:     'medicine-retail',
     no:       '004',
-    category: 'Marketing · Analytics',
-    title:    'Digital Strategy',
-    year:     '2024',
-    result:   '+312% traffic',
+    category: 'Retail · Visual Merchandising',
+    title:    'Medicine',
+    year:     '2022–2025',
+    result:   'Trzy lata, zespół 6–10 osób',
     size:     'wide',   // 2 cols
     bg:       'linear-gradient(140deg, #BEC4B0 0%, #8E9A80 50%, #4A5238 100%)',
   },
@@ -221,7 +221,7 @@ export default function SelectedWork() {
               fontFamily: 'var(--font-primary)', fontWeight: 300,
               fontSize: 15, color: 'var(--mid-gray)', letterSpacing: '-0.01em',
             }}>
-              8 projects in the archive
+              7 projects in the archive
             </p>
             <Link href="/archive" className="link-underline">
               View all work
