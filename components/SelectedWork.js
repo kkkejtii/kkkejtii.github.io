@@ -27,6 +27,7 @@ const projects = [
     title:    'Pracownie Optyczne',
     year:     '2026',
     result:   'Sieć ~84 salonów, ~50 profili',
+    image:    '/work/salon.jpg',
     size:     'large',   // 2 rows
     bg:       'linear-gradient(145deg, #C8B89A 0%, #9A7D60 45%, #3D2E20 100%)',
   },
@@ -37,6 +38,7 @@ const projects = [
     title:    'Automatyzacja odpowiedzi',
     year:     '2026',
     result:   'AI pisze, człowiek zatwierdza',
+    image:    '/portrait.webp',
     size:     'normal',
     bg:       'linear-gradient(155deg, #D4C8B8 0%, #A89278 50%, #5A4434 100%)',
   },
@@ -47,6 +49,7 @@ const projects = [
     title:    'Akademia Contentu',
     year:     '2026',
     result:   'Sześć odcinków, autorski program',
+    image:    '/work/akademia.jpg',
     size:     'normal',
     bg:       'linear-gradient(160deg, #E0D8CC 0%, #B8A890 50%, #6A5843 100%)',
   },
@@ -57,6 +60,7 @@ const projects = [
     title:    'Medicine',
     year:     '2022–2025',
     result:   'Trzy lata, zespół 6–10 osób',
+    image:    '/photo.webp',
     size:     'wide',   // 2 cols
     bg:       'linear-gradient(140deg, #BEC4B0 0%, #8E9A80 50%, #4A5238 100%)',
   },
@@ -97,6 +101,21 @@ function ProjectCard({ project, index }) {
           }}
             className="grain relative work-card-img-wrap"
           >
+            {/* Real photo, when the project has one */}
+            {project.image && (
+              <img
+                src={project.image}
+                alt=""
+                loading="lazy"
+                style={{
+                  position: 'absolute', inset: 0,
+                  width: '100%', height: '100%',
+                  objectFit: 'cover',
+                  objectPosition: project.imagePosition || '50% 35%',
+                }}
+              />
+            )}
+
             {/* Parallax wash — scales with image */}
             <motion.div
               style={{
