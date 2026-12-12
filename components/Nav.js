@@ -7,9 +7,10 @@ import { usePathname } from 'next/navigation';
 import { SITE_EMAIL } from '../lib/site';
 
 const navLinks = [
-  { label: 'About',   href: '/#about' },
-  { label: 'Archive', href: '/archive' },
-  { label: 'Contact', href: '/#contact' },
+  { label: 'About',       href: '/#about' },
+  { label: 'Archive',     href: '/archive' },
+  { label: 'Dla optyków', href: '/lp/optyka' },
+  { label: 'Contact',     href: '/#contact' },
 ];
 
 const ease = [0.25, 0.46, 0.45, 0.94];
