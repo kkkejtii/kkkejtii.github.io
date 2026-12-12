@@ -18,12 +18,23 @@ const reels = [
     brand: 'Pracownie Optyczne',
   },
   {
-    src: '/lp/kulisy.mp4',
-    poster: '/lp/kulisy.jpg',
-    label: 'Kulisy nagrywania w salonie',
+    src: '/lp/poradnik.mp4',
+    poster: '/lp/poradnik.jpg',
+    label: 'Poradnik nagrany w salonie',
     brand: 'Pracownie Optyczne',
   },
-  { src: '', label: 'Kolejna rolka', brand: 'Pracownie Optyczne' },
+  {
+    src: '/lp/oprawy.mp4',
+    poster: '/lp/oprawy.jpg',
+    label: 'Dobór opraw',
+    brand: 'Pracownie Optyczne',
+  },
+  {
+    src: '/lp/kulisy.mp4',
+    poster: '/lp/kulisy.jpg',
+    label: 'Kulisy: tak powstaje rolka',
+    brand: 'Pracownie Optyczne',
+  },
 ];
 
 /* ───────────────────────────────────────────────────────────────
