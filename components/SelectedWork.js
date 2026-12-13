@@ -75,17 +75,6 @@ const projects = [
     size:     'normal',
     bg:       'linear-gradient(150deg, #E8EEF6 0%, #9FB4CE 50%, #1B2F55 100%)',
   },
-  {
-    slug:     'medicine-retail',
-    no:       '006',
-    category: 'Retail · Visual Merchandising',
-    title:    'Medicine',
-    year:     '2022–2025',
-    result:   'Trzy lata, zespół 6–10 osób',
-    image:    '/photo.webp',
-    size:     'wide',   // 2 cols
-    bg:       'linear-gradient(140deg, #BEC4B0 0%, #8E9A80 50%, #4A5238 100%)',
-  },
 ];
 
 function ProjectCard({ project, index }) {
@@ -262,7 +251,7 @@ export default function SelectedWork() {
               fontFamily: 'var(--font-primary)', fontWeight: 300,
               fontSize: 15, color: 'var(--mid-gray)', letterSpacing: '-0.01em',
             }}>
-              9 projects in the archive
+              8 projects in the archive
             </p>
             <Link href="/archive" className="link-underline">
               View all work
