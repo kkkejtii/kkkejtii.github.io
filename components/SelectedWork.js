@@ -24,7 +24,7 @@ const projects = [
     slug:     'pracownie-optyczne',
     no:       '001',
     category: 'Marketing · Social Media',
-    title:    'Pracownie Optyczne',
+    title:    'Tworzenie contentu',
     year:     '2026',
     result:   'Sieć ~84 salonów, ~50 profili',
     image:    '/work/salon.jpg',
@@ -51,11 +51,22 @@ const projects = [
     result:   'Sześć odcinków, autorski program',
     image:    '/work/akademia.jpg',
     size:     'normal',
-    bg:       'linear-gradient(160deg, #E0D8CC 0%, #B8A890 50%, #6A5843 100%)',
+    bg:       'linear-gradient(160deg, #FFFFFF 0%, #F3EFE9 100%)',
+  },
+  {
+    slug:     'magazyn-trendy',
+    no:       '004',
+    category: 'Content · Print',
+    title:    'Magazyn „Trendy”',
+    year:     '2026',
+    result:   'Dwa wydania w roku, spięte z serią wideo',
+    image:    '',
+    size:     'normal',
+    bg:       'linear-gradient(150deg, #EFE7DB 0%, #C9B79B 50%, #6B563E 100%)',
   },
   {
     slug:     'medicine-retail',
-    no:       '004',
+    no:       '005',
     category: 'Retail · Visual Merchandising',
     title:    'Medicine',
     year:     '2022–2025',
@@ -240,7 +251,7 @@ export default function SelectedWork() {
               fontFamily: 'var(--font-primary)', fontWeight: 300,
               fontSize: 15, color: 'var(--mid-gray)', letterSpacing: '-0.01em',
             }}>
-              7 projects in the archive
+              8 projects in the archive
             </p>
             <Link href="/archive" className="link-underline">
               View all work
