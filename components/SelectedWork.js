@@ -21,44 +21,59 @@ function Fade({ children, delay = 0, y = 20 }) {
 
 const projects = [
   {
-    slug:     'summer-campaign',
+    slug:     'pracownie-optyczne',
     no:       '001',
-    category: 'Social Media · Marketing',
-    title:    'Summer Campaign',
-    year:     '2024',
-    result:   'Organic reach ×3.4',
+    category: 'Marketing · Social Media',
+    title:    'Tworzenie contentu',
+    year:     '2026',
+    result:   'Sieć ~84 salonów, ~50 profili',
+    image:    '/work/salon.jpg',
     size:     'large',   // 2 rows
     bg:       'linear-gradient(145deg, #C8B89A 0%, #9A7D60 45%, #3D2E20 100%)',
   },
   {
-    slug:     'editorial-series',
+    slug:     'automatyzacja-n8n',
     no:       '002',
-    category: 'Content Creation · Modeling',
-    title:    'Editorial Series',
-    year:     '2023',
-    result:   '+220% growth',
+    category: 'Automatyzacja · AI',
+    title:    'Automatyzacja odpowiedzi',
+    year:     '2026',
+    result:   'AI pisze, człowiek zatwierdza',
+    image:    '/work/n8n.jpg',
     size:     'normal',
     bg:       'linear-gradient(155deg, #D4C8B8 0%, #A89278 50%, #5A4434 100%)',
   },
   {
-    slug:     'brand-identity-project',
+    slug:     'akademia-contentu',
     no:       '003',
-    category: 'Brand Collaborations',
-    title:    'Brand Identity',
-    year:     '2024',
-    result:   'Visual system',
+    category: 'Szkolenia · Content',
+    title:    'Akademia Contentu',
+    year:     '2026',
+    result:   'Sześć odcinków, autorski program',
+    image:    '/work/akademia.jpg',
     size:     'normal',
-    bg:       'linear-gradient(160deg, #E0D8CC 0%, #B8A890 50%, #6A5843 100%)',
+    bg:       'linear-gradient(160deg, #FFFFFF 0%, #F3EFE9 100%)',
   },
   {
-    slug:     'digital-strategy',
+    slug:     'magazyn-trendy',
     no:       '004',
-    category: 'Marketing · Analytics',
-    title:    'Digital Strategy',
-    year:     '2024',
-    result:   '+312% traffic',
-    size:     'wide',   // 2 cols
-    bg:       'linear-gradient(140deg, #BEC4B0 0%, #8E9A80 50%, #4A5238 100%)',
+    category: 'Content · Print',
+    title:    'Magazyn „Trendy”',
+    year:     '2026',
+    result:   'Pięć trendów sezonu, wydanie od A do Z',
+    image:    '/work/trendy.jpg',
+    size:     'normal',
+    bg:       'linear-gradient(150deg, #EFE7DB 0%, #C9B79B 50%, #6B563E 100%)',
+  },
+  {
+    slug:     'ulotka-dane',
+    no:       '005',
+    category: 'Content · Print',
+    title:    'Każdy zawód widzi świat inaczej',
+    year:     '2026',
+    result:   'Materiał edukacyjny oparty na danych',
+    image:    '/work/ulotka.jpg',
+    size:     'normal',
+    bg:       'linear-gradient(150deg, #E8EEF6 0%, #9FB4CE 50%, #1B2F55 100%)',
   },
 ];
 
@@ -97,6 +112,21 @@ function ProjectCard({ project, index }) {
           }}
             className="grain relative work-card-img-wrap"
           >
+            {/* Real photo, when the project has one */}
+            {project.image && (
+              <img
+                src={project.image}
+                alt=""
+                loading="lazy"
+                style={{
+                  position: 'absolute', inset: 0,
+                  width: '100%', height: '100%',
+                  objectFit: 'cover',
+                  objectPosition: project.imagePosition || '50% 35%',
+                }}
+              />
+            )}
+
             {/* Parallax wash — scales with image */}
             <motion.div
               style={{

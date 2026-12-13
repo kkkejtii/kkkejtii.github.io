@@ -31,12 +31,10 @@ function ClipIn({ children, delay = 0 }) {
 }
 
 const expertise = [
-  { no: '01', area: 'Digital Marketing',    detail: 'Strategy, campaigns, analytics' },
-  { no: '02', area: 'Content Creation',     detail: 'Photo, video, copy, social' },
-  { no: '03', area: 'Personal Branding',    detail: 'Identity, positioning, growth' },
-  { no: '04', area: 'Visual Merchandising', detail: 'Retail experience, displays' },
-  { no: '05', area: 'Creative Direction',   detail: 'Editorials, campaigns, art direction' },
-  { no: '06', area: 'Modeling & Lifestyle', detail: 'Fashion, beauty, UGC content' },
+  { no: '01', area: 'Content i wideo',       detail: 'Scenariusze, rolki, zdjęcia, copy' },
+  { no: '02', area: 'Kampanie i dane',       detail: 'Meta Ads, lead gen, KPI, Power BI' },
+  { no: '03', area: 'Automatyzacja z AI',    detail: 'n8n, Meta API, Slack' },
+  { no: '04', area: 'Visual merchandising',  detail: 'Ekspozycja, lay-out, retail' },
 ];
 
 export default function About() {
@@ -181,11 +179,11 @@ export default function About() {
                 fontSize: 'clamp(18px, 2.2vw, 24px)',
                 color: 'var(--charcoal)', lineHeight: 1.45,
               }}>
-                "Marketing nie dotyczy już rzeczy,<br />
-                które robisz, ale historii, które opowiadasz."
+                Zanim zaczęłam robić marketing,<br />
+                prowadziłam sklep.
               </p>
               <p className="t-caption" style={{ marginTop: 12, color: 'var(--gold)' }}>
-                — Seth Godin
+                Dlatego patrzę na kampanię od strony sali sprzedaży, nie tylko ekranu
               </p>
             </div>
           </Fade>
