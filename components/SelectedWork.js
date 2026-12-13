@@ -38,7 +38,7 @@ const projects = [
     title:    'Automatyzacja odpowiedzi',
     year:     '2026',
     result:   'AI pisze, człowiek zatwierdza',
-    image:    '/portrait.webp',
+    image:    '/work/n8n.jpg',
     size:     'normal',
     bg:       'linear-gradient(155deg, #D4C8B8 0%, #A89278 50%, #5A4434 100%)',
   },
