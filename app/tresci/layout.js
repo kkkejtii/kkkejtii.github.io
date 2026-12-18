@@ -9,8 +9,8 @@ export const metadata = {
     template: `%s — ${SITE_NAME}`,
   },
   description:
-    'Archiwum materiałów Katarzyny Kołodziej — rolki, wideo, posty i materiały drukowane ' +
-    'tworzone dla marek: Pracownie Optyczne, Moya Matcha, Varsobagel.',
+    'Archiwum materiałów Katarzyny Kołodziej — rolki i materiały drukowane ' +
+    'tworzone dla marek, m.in. Pracownie Optyczne.',
   alternates: { canonical: '/tresci' },
 };
 

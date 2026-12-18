@@ -316,7 +316,7 @@ export default function TresciPage() {
                 maxWidth: 460, marginTop: 20, lineHeight: 1.65, letterSpacing: '-0.01em',
               }}
             >
-              Rolki, wideo, posty i materiały drukowane, które zrobiłam dla marek —
+              Rolki i materiały drukowane, które zrobiłam dla marek —
               pojedyncze materiały, nie opisy projektów.
             </motion.p>
           </div>
