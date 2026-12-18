@@ -1,7 +1,6 @@
 import Nav from '../components/Nav';
 import Hero from '../components/Hero';
 import About from '../components/About';
-import SelectedWork from '../components/SelectedWork';
 import Services from '../components/Services';
 import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
@@ -15,7 +14,6 @@ export default function HomePage() {
       <main>
         <Hero />
         <About />
-        <SelectedWork />
         <Services />
         <ContactSection />
       </main>

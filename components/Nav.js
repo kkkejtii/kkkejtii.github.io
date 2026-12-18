@@ -8,7 +8,6 @@ import { SITE_EMAIL } from '../lib/site';
 
 const navLinks = [
   { label: 'About',       href: '/#about' },
-  { label: 'Archive',     href: '/archive' },
   { label: 'Treści',      href: '/tresci' },
   { label: 'Dla optyków', href: '/lp/optyka' },
   { label: 'Contact',     href: '/#contact' },

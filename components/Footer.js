@@ -43,7 +43,7 @@ export default function Footer() {
 
         <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 24 }}>
           {[
-            { l: 'Archive', h: '/archive' },
+            { l: 'Treści', h: '/tresci' },
             { l: 'Instagram', h: 'https://www.instagram.com/kkkejtii/' },
             { l: 'LinkedIn', h: 'https://www.linkedin.com/in/katarzyna-kolodziej/' },
           ].map(({ l, h }) => (
