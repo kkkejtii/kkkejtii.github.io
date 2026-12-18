@@ -148,7 +148,7 @@ export default function Hero() {
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
               <button
                 className="btn-primary"
-                onClick={() => document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' })}
+                onClick={() => { window.location.href = '/tresci/'; }}
                 style={{ background: '#F5EFE4', color: '#1C1408', borderColor: '#F5EFE4' }}
               >
                 See My Work
