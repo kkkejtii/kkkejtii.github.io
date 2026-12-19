@@ -111,7 +111,7 @@ export default function OptykaLanding() {
           <h2 className="t-heading" style={{ fontSize: 'clamp(24px, 3.6vw, 38px)', color: 'var(--off-white)', maxWidth: '20ch' }}>
             Content, który buduje markę
           </h2>
-          <ReelsCarousel limit={15} />
+          <ReelsCarousel limit={24} />
         </div>
       </section>
 
