@@ -1,4 +1,5 @@
 import { SITE_EMAIL } from '../../../lib/site';
+import ReelsCarousel from '../../../components/ReelsCarousel';
 
 export const metadata = {
   title: 'Content dla salonów optycznych — Katarzyna Kołodziej',
@@ -7,44 +8,13 @@ export const metadata = {
 };
 
 /* ───────────────────────────────────────────────────────────────
-   ROLKI — podmień `src` na nazwy plików wrzuconych do /public/lp/.
-   Dopóki `src` jest puste, w tym miejscu rysuje się ramka z opisem.
-   ─────────────────────────────────────────────────────────────── */
-const reels = [
-  {
-    src: '/lp/prezent.mp4',
-    poster: '/lp/prezent.jpg',
-    label: 'Okulary na prezent',
-    brand: 'Pracownie Optyczne',
-  },
-  {
-    src: '/lp/poradnik.mp4',
-    poster: '/lp/poradnik.jpg',
-    label: 'Poradnik nagrany w salonie',
-    brand: 'Pracownie Optyczne',
-  },
-  {
-    src: '/lp/oprawy.mp4',
-    poster: '/lp/oprawy.jpg',
-    label: 'Dobór opraw',
-    brand: 'Pracownie Optyczne',
-  },
-  {
-    src: '/lp/kulisy.mp4',
-    poster: '/lp/kulisy.jpg',
-    label: 'Kulisy: tak powstaje rolka',
-    brand: 'Pracownie Optyczne',
-  },
-];
-
-/* ───────────────────────────────────────────────────────────────
    PAKIETY — ceny są propozycją, zmieniasz je tutaj jedną liczbą.
    Celowo sprzedajemy produkcję, nie prowadzenie profilu.
    ─────────────────────────────────────────────────────────────── */
 const packages = [
   {
     name: 'Start',
-    price: 'od 900 zł',
+    price: 'od 1000 zł',
     unit: 'jednorazowo',
     forWhom: 'Dla salonu, który dopiero zaczyna',
     items: [
@@ -57,7 +27,7 @@ const packages = [
   },
   {
     name: 'Stały content',
-    price: '1200 zł',
+    price: 'od 1500 zł',
     unit: 'miesięcznie, umowa na 3 miesiące',
     forWhom: 'Dla salonu, który chce publikować regularnie',
     items: [
@@ -71,7 +41,7 @@ const packages = [
   },
   {
     name: 'Sesja',
-    price: 'od 1500 zł',
+    price: 'od 1900 zł',
     unit: 'jednorazowo',
     forWhom: 'Dla salonu, który chce najpierw sprawdzić efekt',
     items: [
@@ -102,74 +72,6 @@ const steps = [
   },
 ];
 
-function Reel({ src, poster, label, brand }) {
-  return (
-    <figure
-      style={{
-        margin: 0,
-        display: 'flex',
-        flexDirection: 'column',
-        gap: 10,
-        minWidth: 0,
-        flex: '0 0 clamp(210px, 60vw, 330px)',
-        scrollSnapAlign: 'start',
-      }}
-    >
-      <div
-        style={{
-          aspectRatio: '9 / 16',
-          borderRadius: 'var(--r-lg)',
-          overflow: 'hidden',
-          background: 'var(--charcoal)',
-          position: 'relative',
-        }}
-      >
-        {src ? (
-          <video
-            src={src}
-            poster={poster}
-            muted
-            loop
-            playsInline
-            autoPlay
-            preload="none"
-            aria-label={`${label} — ${brand}`}
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-          />
-        ) : (
-          <div
-            style={{
-              position: 'absolute',
-              inset: 0,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              padding: 20,
-              textAlign: 'center',
-              border: '1px dashed rgba(246,243,238,0.35)',
-              borderRadius: 'var(--r-lg)',
-              color: 'rgba(246,243,238,0.6)',
-              fontSize: 12,
-              letterSpacing: '0.08em',
-              textTransform: 'uppercase',
-            }}
-          >
-            miejsce na rolkę
-          </div>
-        )}
-      </div>
-      <figcaption style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-        <span className="t-subheading" style={{ fontSize: 15, color: 'var(--off-white)' }}>
-          {label}
-        </span>
-        <span className="t-caption" style={{ color: 'rgba(246,243,238,0.55)' }}>
-          {brand}
-        </span>
-      </figcaption>
-    </figure>
-  );
-}
-
 export default function OptykaLanding() {
   return (
     <main>
@@ -199,30 +101,17 @@ export default function OptykaLanding() {
             <a className="btn-primary" style={{ background: 'var(--off-white)', color: 'var(--warm-black)', borderColor: 'var(--off-white)' }} href="#kontakt">
               Napisz do mnie
             </a>
-            <a className="btn-ghost-inv" href="#rolki">
-              Zobacz rolki
-            </a>
           </div>
         </div>
       </section>
 
       {/* ── 02 · ROLKI ────────────────────────────────────────── */}
       <section className="section-dark" id="rolki" style={{ paddingTop: 0, paddingBottom: 'clamp(72px, 10vw, 120px)' }}>
-        <div className="container">
-          <div
-            style={{
-              display: 'flex',
-              gap: 16,
-              overflowX: 'auto',
-              scrollSnapType: 'x mandatory',
-              paddingBottom: 8,
-              WebkitOverflowScrolling: 'touch',
-            }}
-          >
-            {reels.map((r) => (
-              <Reel key={r.label} {...r} />
-            ))}
-          </div>
+        <div className="container" style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
+          <h2 className="t-heading" style={{ fontSize: 'clamp(24px, 3.6vw, 38px)', color: 'var(--off-white)', maxWidth: '20ch' }}>
+            Content, który buduje markę
+          </h2>
+          <ReelsCarousel limit={15} />
         </div>
       </section>
 
@@ -273,46 +162,6 @@ export default function OptykaLanding() {
                 </p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── 05 · DOWÓD ────────────────────────────────────────── */}
-      <section className="section" style={{ paddingTop: 0 }}>
-        <div className="container" style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
-          <p className="t-label">Dla kogo już to robię</p>
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-              gap: 20,
-            }}
-          >
-            <div className="card-premium" style={{ padding: 24, display: 'flex', flexDirection: 'column', gap: 8 }}>
-              <h3 className="t-subheading" style={{ fontSize: 19 }}>
-                Pracownie Optyczne
-              </h3>
-              <p className="t-body" style={{ fontSize: 15 }}>
-                Sieć salonów optycznych w całej Polsce. Prowadzę content marki i profili lokalnych —
-                rolki, posty, kampanie, szkolenia dla zespołów w salonach.
-              </p>
-            </div>
-            <div className="card-premium" style={{ padding: 24, display: 'flex', flexDirection: 'column', gap: 8 }}>
-              <h3 className="t-subheading" style={{ fontSize: 19 }}>
-                Moya Matcha
-              </h3>
-              <p className="t-body" style={{ fontSize: 15 }}>
-                Warszawska marka gastro. Content wideo i zdjęciowy.
-              </p>
-            </div>
-            <div className="card-premium" style={{ padding: 24, display: 'flex', flexDirection: 'column', gap: 8 }}>
-              <h3 className="t-subheading" style={{ fontSize: 19 }}>
-                Varsobagel / Bisou
-              </h3>
-              <p className="t-body" style={{ fontSize: 15 }}>
-                Warszawska marka gastro. Content wideo i zdjęciowy.
-              </p>
-            </div>
           </div>
         </div>
       </section>
