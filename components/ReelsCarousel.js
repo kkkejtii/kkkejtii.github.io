@@ -12,12 +12,17 @@
  */
 
 import { useRef, useState, useEffect, useCallback } from 'react';
-import { content, CATEGORIES, LANDING_ORDER, LANDING_EXCLUDE_CATS } from '../lib/content';
+import {
+  content, CATEGORIES, LANDING_ORDER, LANDING_EXCLUDE_CATS, LANDING_EXCLUDE_IDS,
+} from '../lib/content';
 
 /* Rolki na landing: bez kategorii wykluczonych, w zadanej kolejności */
 function landingReels(limit) {
   const pool = content.filter(
-    (c) => c.media.kind === 'video' && !LANDING_EXCLUDE_CATS.includes(c.cat)
+    (c) =>
+      c.media.kind === 'video' &&
+      !LANDING_EXCLUDE_CATS.includes(c.cat) &&
+      !LANDING_EXCLUDE_IDS.includes(c.id)
   );
   const rank = (c) => {
     const i = LANDING_ORDER.indexOf(c.id);
